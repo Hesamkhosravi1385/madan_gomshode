@@ -1,0 +1,6 @@
+{
+  "name": "نشانِ معبد فراموش‌شده",
+  "description": "بازی معمایی و مدیریت منابع باستان‌شناسی ایرانی در دل ویرانه‌های زیرزمینی معبد فراموش‌شده، با همراهی حسام و مهنوش.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

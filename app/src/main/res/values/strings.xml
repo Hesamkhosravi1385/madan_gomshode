@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">نشانِ معبد فراموش‌شده</string>
+    <string name="subtitle_english">Sign of the Forgotten Temple</string>
+    <string name="menu_play_continue">ادامه کاوش</string>
+    <string name="menu_chapter_map">نقشه فصل‌ها</string>
+    <string name="menu_temple_store">فروشگاه معبد</string>
+    <string name="menu_explorer_journal">دفترچه یادداشت کاوشگر</string>
+    <string name="hud_torches">مشعل</string>
+    <string name="hud_coins">سکه باستانی</string>
+    <string name="hud_gems">یاقوت فیروزه‌ای</string>
+    <string name="cd_sound_on">قطع صدای بازی</string>
+    <string name="cd_sound_off">وصل صدای بازی</string>
+    <string name="cd_back_to_menu">بازگشت به منوی اصلی</string>
+    <string name="cd_restart_level">شروع مجدد مرحله</string>
+    <string name="cd_hesam_portrait">تصویر حسام کاوشگر</string>
+    <string name="cd_mahnoush_portrait">تصویر مهنوش باستان‌شناس</string>
+    <string name="cd_guardian_portrait">تصویر نگهبان معبد</string>
+    <string name="cd_temple_backdrop">پس‌زمینه معبد فراموش‌شده</string>
+</resources>
